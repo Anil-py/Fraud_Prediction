@@ -1,6 +1,6 @@
 # 🛡️ Financial Transaction Anomaly Detector (Fraud Detection)
 
-### [🔗 View the Live Interactive App Here](INSERT_YOUR_STREAMLIT_URL_HERE)
+### [🔗 View the Live Interactive App Here](https://fraudprediction-7kba6vvkdcepyb56e9hfzc.streamlit.app/)
 
 ## 📌 Business Overview
 In high-volume banking operations, fraud detection systems often suffer from **"Alert Fatigue."** Rule-based systems flag too many legitimate transactions (False Positives), wasting manual review hours. 
@@ -42,4 +42,5 @@ The model was trained on the **PaySim Synthetic Financial Dataset**.
 3.  **Simulate Attack:** Toggle the **"Simulate Attack"** switch. This mimics a ledger-freeze attack (common in the PaySim dataset). Submit the transaction and watch the XGBoost model intercept and block the fraud.
 
 ---
+
 *Created as part of a professional transition into Data Science and Financial Analytics.*
