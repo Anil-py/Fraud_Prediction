@@ -1,6 +1,6 @@
 # 🛡️ Financial Transaction Anomaly Detector (Fraud Detection)
 
-### [🔗 View the Live Interactive App Here](https://fraudprediction-7kba6vvkdcepyb56e9hfzc.streamlit.app/)
+## [🔗 View the Live Interactive App Here](https://fraudprediction-7kba6vvkdcepyb56e9hfzc.streamlit.app/)
 
 ## 📌 Business Overview
 In high-volume banking operations, fraud detection systems often suffer from **"Alert Fatigue."** Rule-based systems flag too many legitimate transactions (False Positives), wasting manual review hours. 
@@ -44,3 +44,4 @@ The model was trained on the **PaySim Synthetic Financial Dataset**.
 ---
 
 *Created as part of a professional transition into Data Science and Financial Analytics.*
+
